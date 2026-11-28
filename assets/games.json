@@ -1,23 +1,14 @@
 {
- "built": "2026-11-27 09:21 CT",
+ "built": "2026-11-28 09:22 CT",
  "games": [
   {
-   "id": "401858536",
-   "date": "2026-11-27",
-   "title": "Husker Football at Iowa",
-   "time": "Fri · 11:08 AM · CBS",
-   "note": "",
-   "feed": "neb_fb",
-   "sort": "2026-11-27T11:08:00-06:00"
-  },
-  {
-   "id": "401920544",
-   "date": "2026-11-27",
-   "title": "Creighton Hoops vs Gonzaga",
-   "time": "Fri · 10 PM · ESPN",
+   "id": "401920536",
+   "date": "2026-11-28",
+   "title": "Creighton Hoops vs Louisville",
+   "time": "Sat · 9:30 PM · ESPN",
    "note": "",
    "feed": "cu_mbb",
-   "sort": "2026-11-27T22:00:00-06:00"
+   "sort": "2026-11-28T21:30:00-06:00"
   },
   {
    "id": "401918787",
