@@ -1,15 +1,6 @@
 {
- "built": "2026-11-28 09:22 CT",
+ "built": "2026-11-29 09:17 CT",
  "games": [
-  {
-   "id": "401920536",
-   "date": "2026-11-28",
-   "title": "Creighton Hoops vs Louisville",
-   "time": "Sat · 9:30 PM · ESPN",
-   "note": "",
-   "feed": "cu_mbb",
-   "sort": "2026-11-28T21:30:00-06:00"
-  },
   {
    "id": "401918787",
    "date": "2026-12-01",
@@ -23,7 +14,7 @@
    "id": "401909496",
    "date": "2026-12-01",
    "title": "Creighton Hoops vs Oral Roberts",
-   "time": "Tue · 7 PM · ESPN+",
+   "time": "Tue · 7 PM",
    "note": "",
    "feed": "cu_mbb",
    "sort": "2026-12-01T19:00:00-06:00"
