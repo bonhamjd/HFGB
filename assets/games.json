@@ -1,15 +1,6 @@
 {
- "built": "2026-12-03 09:21 CT",
+ "built": "2026-12-04 09:20 CT",
  "games": [
-  {
-   "id": "401933280",
-   "date": "2026-12-03",
-   "title": "Husker Volleyball vs Fairleigh Dickinson",
-   "time": "Thu · 7 PM · ESPN+",
-   "note": "",
-   "feed": "neb_vb",
-   "sort": "2026-12-03T19:00:00-06:00"
-  },
   {
    "date": "2026-12-04",
    "title": "Archangels Catholic Girls Hoops vs Palmer",
@@ -17,6 +8,15 @@
    "note": "",
    "feed": "schools",
    "sort": "2026-12-04T16:00"
+  },
+  {
+   "id": "401933335",
+   "date": "2026-12-04",
+   "title": "Husker Volleyball vs Miami",
+   "time": "Fri · 7 PM",
+   "note": "",
+   "feed": "neb_vb",
+   "sort": "2026-12-04T19:00:00-06:00"
   },
   {
    "id": "401909497",
