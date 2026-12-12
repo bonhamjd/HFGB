@@ -1,31 +1,6 @@
 {
- "built": "2026-12-11 09:26 CT",
+ "built": "2026-12-12 09:16 CT",
  "games": [
-  {
-   "date": "2026-12-11",
-   "title": "Humphrey-Lindsay Girls Hoops vs Howells-Dodge",
-   "time": "Fri · 6:00 PM",
-   "note": "",
-   "feed": "schools",
-   "sort": "2026-12-11T18:00"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Humphrey-Lindsay Boys Hoops vs Howells-Dodge",
-   "time": "Fri · 7:30 PM",
-   "note": "",
-   "feed": "schools",
-   "sort": "2026-12-11T19:30"
-  },
-  {
-   "id": "401933355",
-   "date": "2026-12-11",
-   "title": "Husker Volleyball vs Texas",
-   "time": "Fri · 8 PM",
-   "note": "",
-   "feed": "neb_vb",
-   "sort": "2026-12-11T20:00:00-06:00"
-  },
   {
    "id": "401921438",
    "date": "2026-12-12",
@@ -60,6 +35,15 @@
    "note": "",
    "feed": "cu_mbb",
    "sort": "2026-12-12T21:00:00-06:00"
+  },
+  {
+   "id": "401933359",
+   "date": "2026-12-13",
+   "title": "Husker Volleyball vs Penn State",
+   "time": "Sun · 2:30 PM",
+   "note": "",
+   "feed": "neb_vb",
+   "sort": "2026-12-13T14:30:00-06:00"
   },
   {
    "date": "2026-12-15",
