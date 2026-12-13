@@ -1,41 +1,6 @@
 {
- "built": "2026-12-12 09:16 CT",
+ "built": "2026-12-13 09:17 CT",
  "games": [
-  {
-   "id": "401921438",
-   "date": "2026-12-12",
-   "title": "Husker Women's Hoops vs Texas A&M",
-   "time": "Sat · 11 AM · BTN",
-   "note": "",
-   "feed": "neb_wbb",
-   "sort": "2026-12-12T11:00:00-06:00"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Archangels Catholic Girls Hoops vs Scotus",
-   "time": "Sat · 3:00 PM",
-   "note": "",
-   "feed": "schools",
-   "sort": "2026-12-12T15:00"
-  },
-  {
-   "id": "401921690",
-   "date": "2026-12-12",
-   "title": "Husker Men's Hoops vs Missouri",
-   "time": "Sat · 6 PM · ESPNU",
-   "note": "",
-   "feed": "neb_mbb",
-   "sort": "2026-12-12T18:00:00-06:00"
-  },
-  {
-   "id": "401909498",
-   "date": "2026-12-12",
-   "title": "Creighton Hoops vs Gonzaga",
-   "time": "Sat · 9 PM · Fox",
-   "note": "",
-   "feed": "cu_mbb",
-   "sort": "2026-12-12T21:00:00-06:00"
-  },
   {
    "id": "401933359",
    "date": "2026-12-13",
@@ -148,6 +113,15 @@
    "note": "",
    "feed": "neb_mbb",
    "sort": "2026-12-30T13:00:00-06:00"
+  },
+  {
+   "id": "401874429",
+   "date": "2026-12-31",
+   "title": "Husker Football vs Florida",
+   "time": "Thu · 11 AM · ESPN",
+   "note": "",
+   "feed": "neb_fb",
+   "sort": "2026-12-31T11:00:00-06:00"
   },
   {
    "id": "401920582",
